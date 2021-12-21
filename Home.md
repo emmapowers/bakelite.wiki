@@ -48,3 +48,7 @@ Enums are numerical
 ### Fixed Length Arrays
 
 ### Variable Length Arrays
+
+## Framing
+
+## Protocol
