@@ -30,7 +30,9 @@
 |int      |N bits     |           |
 |flag     |1 bit      |           |
 
-## complex types
+
+
+## Complex Types
 * enum
 * struct
 * array
@@ -38,3 +40,11 @@
 
 ### Enums
 Enums are numerical
+
+### Struct
+
+### Bitfield
+
+### Fixed Length Arrays
+
+### Variable Length Arrays
