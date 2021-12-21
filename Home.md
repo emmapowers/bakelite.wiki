@@ -1,7 +1,8 @@
 # Protocol Defenition
 
-## Numeric Types
-|NAME     |SIZE    |DESCRIPTION|
+## Primitive Types
+### Numeric Types
+|Name     |Size    |Description|
 |---------|--------|-----------|
 |int8     |8       |           |
 |int16    |16      |           |
@@ -15,22 +16,25 @@
 |float64  |64      |           |
 |boolean  |1       |           |
 
-## Variable
-NAME      SIZE        DESCRIPTION
-bytes     Fixes, N+1
-string    Fixed, N+1
 
-## bitfield types
-NAME      SIZE        DESCRIPTION
-uint      N bits
-int       N bits
-flag      1 bit
+### Variable Length
+|Name     |Size       |Description|
+|---------|-----------|-----------|
+|bytes    |Fixes, N+1 |           |
+|string   |Fixed, N+1 |           |
+
+### Bitfield Types
+|Name     |Size       |Description|
+|---------|-----------|-----------|
+|uint     |N bits     |           |
+|int      |N bits     |           |
+|flag     |1 bit      |           |
 
 ## complex types
-enum
-struct
-array
-bitfield
+* enum
+* struct
+* array
+* bitfield
 
-# Enums
+### Enums
 Enums are numerical
