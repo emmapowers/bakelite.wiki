@@ -17,11 +17,11 @@
 |string   |Fixed, N+1  | A null-terminated list of uint8s, with optional encoding (ascii or utf8) |
 
 ### Bitfield Types
-|Name     |Size (Bits)|Description|
-|---------|-----------|-----------|
-|uint     |N bits     |           |
-|int      |N bits     |           |
-|flag     |1 bit      |           |
+|Name     |Size (Bits)|Description        |
+|---------|-----------|-------------------|
+|uint{N}  |N bits     | Unsigned integer  |
+|int{N}   |N bits     | Signed integer    |
+|flag{N}  |1 bit      | True/False value  |
 
 
 
