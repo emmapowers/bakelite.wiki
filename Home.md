@@ -20,8 +20,8 @@
 ### Variable Length
 |Name     |Size       |Description|
 |---------|-----------|-----------|
-|bytes    |Fixes, N+1 |           |
-|string   |Fixed, N+1 |           |
+|bytes    |Fixes, N+1 | A list of uint8s |
+|string   |Fixed, N+1 | A null-terminated list of uint8s, with optional encoding (ascii or utf8) |
 
 ### Bitfield Types
 |Name     |Size       |Description|
