@@ -2,7 +2,7 @@
 
 ## Primitive Types
 ### Numeric Types
-|Name                          |Size          |Description            |
+|Name                          |Size (Bytes)  |Description            |
 |------------------------------|--------------|-----------------------|
 |int8, int16, 1nt32, int64     |8, 16, 32, 64 | Signed integer        |
 |uint8, uint16, uint32, uint64 |8, 16, 32, 64 | Unsigned integer      |
@@ -11,13 +11,13 @@
 
 
 ### Variable Length
-|Name     |Size       |Description|
-|---------|-----------|-----------|
-|bytes    |Fixes, N+1 | A list of uint8s |
-|string   |Fixed, N+1 | A null-terminated list of uint8s, with optional encoding (ascii or utf8) |
+|Name     |Size (Bytes)|Description|
+|---------|------------|-----------|
+|bytes    |Fixes, N+1  | A list of uint8s |
+|string   |Fixed, N+1  | A null-terminated list of uint8s, with optional encoding (ascii or utf8) |
 
 ### Bitfield Types
-|Name     |Size       |Description|
+|Name     |Size (Bits)|Description|
 |---------|-----------|-----------|
 |uint     |N bits     |           |
 |int      |N bits     |           |
