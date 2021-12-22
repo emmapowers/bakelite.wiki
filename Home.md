@@ -2,19 +2,12 @@
 
 ## Primitive Types
 ### Numeric Types
-|Name     |Size    |Description|
-|---------|--------|-----------|
-|int8     |8       |           |
-|int16    |16      |           |
-|int32    |32      |           |
-|int64    |64      |           |
-|uint8    |8       |           |
-|uint16   |16      |           |
-|uint32   |32      |           |
-|uint64   |64      |           |
-|float32  |32      |           |
-|float64  |64      |           |
-|boolean  |1       |           |
+|Name                          |Size          |Description            |
+|------------------------------|--------------|-----------------------|
+|int8, int16, 1nt32, int64     |8, 16, 32, 64 | Signed integer        |
+|uint8, uint16, uint32, uint64 |8, 16, 32, 64 | Unsigned integer      |
+|float32, float64              |32, 64        | Floating point number |
+|boolean                       |1             | true/false value      |
 
 
 ### Variable Length
