@@ -1,5 +1,16 @@
 # Protocol Definition
 
+## Design Goals
+* Simple
+* Easily understood on-wire layout
+* Composable
+* Suitable for working with hardware
+* Low boilerplate
+
+## Design Non-Goals
+* Not intended for use as a file interchange format
+* Not useful in situations where one side doesn't know the schema
+
 ## Primitive Types
 ### Numeric Types
 |Name                          |Size (Bytes)  |Description            |
