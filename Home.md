@@ -40,7 +40,7 @@ For example:
 <tr><td>Purpose</td><td>Size</td><td colspan=3>Data</td></tr>
 </table>
 
-#### String (Fixed) `string[5]`
+#### String (Fixed) `string[n]`
 Strings are always null terminated.
 If a string has a fixed length, any un-used characters will be null.
 
@@ -59,7 +59,7 @@ The below example is invalid, because there is no room to store the null byte.
 <tr><td>Value</td><td>H</td><td>e</td><td>l</td><td>l</td><td>o</td></tr>
 </table>
 
-#### String (Variable) `string[5]`
+#### String (Variable) `string[]`
 Unlike `bytes[]` variable lengths strings do not contain a size byte.
 Instead, the serializer will read untill it encounters the first null byte.
 
