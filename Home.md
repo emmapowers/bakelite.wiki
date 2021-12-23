@@ -229,7 +229,7 @@ It is not suitable for Serial, since you may start reading in the middle of a pa
 ### COBS
 COBS is a robust framing alorithm with a low, fixed overhead.
 It it is also computationally efficient.
-Combined with CRC error checking, it is robust against corruption and synchronization loss.
+Combined with CRC error checking, it is robust against corruption and synchronization loss. See the [Wikipedia article](https://en.wikipedia.org/wiki/Consistent_Overhead_Byte_Stuffing) for more details.
 
 COBS is suitable for serial protocols.
 
