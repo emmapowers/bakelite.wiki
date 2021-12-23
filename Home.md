@@ -173,16 +173,69 @@ This limitation also applies when directly serializing a bitfield struct.
 If your bitfield struct is not naturaly a multiple of 8 bits, the `unused{n}` data type can be used to pad the data to the right size.
 
 ### Arrays
+Arrays are created by appending square brackets to the end of a type.
+`[n]` for fixed leng arrays, `[]` for variable length arrays.
+There is some ambiguity when using arrays of strings or bytes.
+In such cases, the array indicator is placed after the type size.
+For example. A list of 5 variable length strings would look like this `string[][5]`.
+
 #### Fixed Length
+Fixed length arrays always contain all their elements.
+For example, an array of type `uint16[3]` will be encoded like this:
+
+<table>
+<tr><td>Type</td><td colspan=6>uint16[3]</td></tr>
+<tr><td>Byte</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+<tr><td>Element</td><td colspan=2>1</td><td colspan=2>2</td><td colspan=2>3</td></tr>
+</table>
 
 #### Variable Length
+Variable length arrays are encided with a length byte, followd by N elements.
+For example:
+
+<table>
+<tr><td>Type</td><td colspan=7>uint16[]</td></tr>
+<tr><td>Byte</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>
+<tr><td>Element</td><td>Size</td><td colspan=2>1</td><td colspan=2>2</td><td colspan=2>3</td></tr>
+</table>
+
 
 ### Choice Types
-Not sure we need these yet...
+Future Version
+
+### Union Types
+Future Version
 
 ## Endianness
-🤷‍♀️
+This will wait for a future version, but a default endianness will be assumed.
+It can then be changed on a protocol, struct, or field level.
 
 ## Framing
+A few different framing types will be supported. For the first verionsion, only COBS will be implemented.
+
+### Fixed
+Frames messages into fixed length packets.
+Use this when your underlying hardware can reliably deliver corruption free fixed length messages.
+
+This is not suitable for serial or TCP links.
+
+### Length Based
+A simple framing methid where a 4 byte length prefix is added to the data before it is transmitted.
+It's a lightweight protocol suitable for situations where the underlying stack provides error correction.
+
+This would be suitable for use with TCP, or with serial protocols that have well defined frame boundaries.
+It is not suitable for Serial, since you may start reading in the middle of a packet.
+
+### COBS
+COBS is a robust framing alorithm with a low, fixed overhead.
+It it is also computationally efficient.
+Combined with CRC error checking, it is robust against corruption and synchronization loss.
+
+COBS is suitable for serial protocols.
+
+#### Error Checking
+By default, CRC32 error checking is used to ensure the frame has been decoded without errors.
+This can be disabled if the link is reliable.
+Future versions may implement other error detection/correction schemes.
 
 ## Protocol
