@@ -87,7 +87,7 @@ __Not for V1__
 |-----------|-----------|----------------------------|
 |uint{N}    |N bits     | Unsigned integer           |
 |int{N}     |N bits     | Signed integer             |
-|flag{N}    |1 bit      | True/False value           |
+|flag       |1 bit      | True/False value           |
 |unused{N}  |N bit      | reserved or padding bits   |
 
 All types have a maximum length of 64 bits.
