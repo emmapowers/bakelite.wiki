@@ -196,7 +196,7 @@ For example:
 <table>
 <tr><td>Type</td><td colspan=7>uint16[]</td></tr>
 <tr><td>Byte</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>
-<tr><td>Element</td><td>Size</td><td colspan=2>1</td><td colspan=2>2</td><td colspan=2>3</td></tr>
+<tr><td>Element</td><td>Size</td><td colspan=2>1</td><td colspan=2>2</td><td colspan=2>...</td></tr>
 </table>
 
 
