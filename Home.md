@@ -82,6 +82,7 @@ For example:
 </table>
 
 ### Bitfield Types
+__Not for V1__
 |Name       |Size (Bits)|Description                 |
 |-----------|-----------|----------------------------|
 |uint{N}    |N bits     | Unsigned integer           |
@@ -127,6 +128,7 @@ For example:
 </table>
 
 ### Bitfield Structs
+__Not for V1__
 A bitfield struct lets you store data which is not byte aligned.
 These can be used in situations where memory or network bandwidth is very tightly constraoned,
 or, when communicating with register based hardware. I2C devices, for example.
@@ -212,12 +214,15 @@ For example:
 
 
 ### Choice Types
+__Not for V1__
 Future Version
 
 ### Union Types
+__Not for V1__
 Future Version
 
 ## Endianness
+__Not for V1__
 This will wait for a future version, but a default endianness will be assumed.
 It can then be changed on a protocol, struct, or field level.
 
@@ -225,12 +230,14 @@ It can then be changed on a protocol, struct, or field level.
 A few different framing types will be supported. For the first verionsion, only COBS will be implemented.
 
 ### Fixed
+__Not for V1__
 Frames messages into fixed length packets.
 Use this when your underlying hardware can reliably deliver corruption free fixed length messages.
 
 This is not suitable for serial or TCP links.
 
 ### Length Based
+__Not for V1__
 A simple framing methid where a 4 byte length prefix is added to the data before it is transmitted.
 It's a lightweight protocol suitable for situations where the underlying stack provides error correction.
 
